@@ -1,11 +1,13 @@
 (Tested on GeForce GT 635M and GeForce GTX 660)
 
 
+
 install nvidia drivers (go to software&updates - choose last proprietary tested)
 
 download cuda8 and Patch1 https://developer.nvidia.com/cuda-release-candidate-download
 
 download cudnn5.1 Library for Linux https://developer.nvidia.com/rdp/cudnn-download
+
 
 ```shell
 
@@ -94,11 +96,12 @@ export PYTHONPATH=/home/null/code/caffe/python:$PYTHONPATH'
 cd ..
 
 cp Makefile.config.example Makefile.config
-```
+
 
 #check make.config file in caffe folder:
-
+```
 uncomment: 
+
 >USE_CUDNN := 1 WITH_PYTHON_LAYER := 1
 
 change: 
@@ -110,6 +113,7 @@ change:
 >INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial
 
 >LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu /usr/lib/x86_64-linux-gnu/hdf5/serial
+
 ```shell
 cd caffe/build
 
