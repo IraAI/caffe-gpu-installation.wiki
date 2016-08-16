@@ -84,7 +84,7 @@ for req in $(cat requirements.txt); do sudo -H pip install $req --upgrade; done
 
 sudo apt-get update
 
-export PYTHONPATH to your python folder in caffe folder. for example:
+#export PYTHONPATH to your python folder in caffe folder. for example:
 
 export PYTHONPATH=/home/null/code/caffe/python:$PYTHONPATH'
 
