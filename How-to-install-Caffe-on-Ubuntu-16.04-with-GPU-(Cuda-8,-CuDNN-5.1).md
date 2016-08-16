@@ -70,8 +70,11 @@ sudo cp lib* /usr/local/cuda-8.0/lib64/
 cd cuda/include/
 
 sudo cp cudnn.h /usr/local/cuda-8.0/include/
+```
+
 CAFFE
 
+```shell
 mkdir ~/code
 
 cd code
@@ -93,7 +96,7 @@ cd ..
 cp Makefile.config.example Makefile.config
 ```
 
-check make.config file in caffe folder:
+#check make.config file in caffe folder:
 
 uncomment: 
 >USE_CUDNN := 1 WITH_PYTHON_LAYER := 1
