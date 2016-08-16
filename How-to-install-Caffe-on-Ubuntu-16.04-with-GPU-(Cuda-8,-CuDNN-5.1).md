@@ -77,7 +77,6 @@ sudo cp cudnn.h /usr/local/cuda-8.0/include/
 CAFFE
 
 ```shell
-mkdir ~/code
 
 cd code
 
