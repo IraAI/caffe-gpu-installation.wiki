@@ -102,6 +102,7 @@ cp Makefile.config.example Makefile.config
 uncomment: 
 
 >USE_CUDNN := 1 
+
 >WITH_PYTHON_LAYER := 1
 
 change: 
